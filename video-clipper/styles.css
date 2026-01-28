@@ -1,0 +1,361 @@
+/* Global Styles */
+* {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Header Styles */
+.main-header {
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+
+.main-header-with-logo {
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+    letter-spacing: -1px;
+    line-height: 1;
+}
+
+.sub-header {
+    font-size: 1.3rem;
+    color: #64748b;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-weight: 400;
+}
+
+/* Status Boxes */
+.success-box {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    border-left: 6px solid #28a745;
+    border-radius: 12px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 6px rgba(40, 167, 69, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.success-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(40, 167, 69, 0.15);
+}
+
+/* Processing Success Card - Enhanced Design */
+.processing-success-card {
+    padding: 2rem 2.5rem;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    border-radius: 16px;
+    margin: 2rem 0;
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
+    transition: all 0.4s ease;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.processing-success-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 32px rgba(16, 185, 129, 0.4);
+}
+
+.processing-success-card h3 {
+    color: #ffffff !important;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin: 0 0 1rem 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.processing-success-card p {
+    color: #f0fdf4 !important;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.processing-success-card strong {
+    color: #ffffff !important;
+    font-weight: 700;
+}
+
+.error-box {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    border-left: 6px solid #dc3545;
+    border-radius: 12px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 6px rgba(220, 53, 69, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.error-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(220, 53, 69, 0.15);
+}
+
+.info-box {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
+    border-left: 6px solid #17a2b8;
+    border-radius: 12px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 6px rgba(23, 162, 184, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(23, 162, 184, 0.15);
+}
+
+/* Clip Cards */
+.clip-card {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 16px;
+    border: 2px solid #e9ecef;
+    margin: 1rem 0;
+    color: #212529;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.clip-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    border-color: #667eea;
+}
+
+.clip-card p {
+    color: #475569 !important;
+    margin: 0.75rem 0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.clip-card strong {
+    color: #1e293b !important;
+    font-weight: 700;
+}
+
+/* Clip Duration Card - Special Styling */
+.clip-duration-card {
+    padding: 1.2rem 1.5rem;
+    background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+    border-radius: 12px;
+    border: 2px solid #6366f1;
+    margin: 1rem 0;
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.15);
+    transition: all 0.3s ease;
+}
+
+.clip-duration-card:hover {
+    transform: translateX(4px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.25);
+    border-color: #4f46e5;
+}
+
+.clip-duration-card p {
+    color: #1e1b4b !important;
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.clip-duration-card strong {
+    color: #312e81 !important;
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+/* Sidebar Enhancements */
+[data-testid="stSidebar"] {
+    width: 400px !important;
+    min-width: 400px !important;
+}
+
+[data-testid="stSidebar"][aria-expanded="true"] {
+    width: 400px !important;
+    min-width: 400px !important;
+}
+
+.css-1d391kg {
+    background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+/* Button Enhancements */
+button[kind="primary"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    padding: 0.75rem 2rem !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3) !important;
+}
+
+button[kind="primary"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4) !important;
+}
+
+/* File Uploader */
+.uploadedFile {
+    border-radius: 10px;
+    border: 2px dashed #667eea;
+    padding: 1rem;
+    transition: all 0.3s ease;
+}
+
+.uploadedFile:hover {
+    border-color: #764ba2;
+    background-color: #f8f9fa;
+}
+
+/* Progress Bar */
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: transparent;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px 10px 0 0;
+    padding: 12px 24px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white !important;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.streamlit-expanderHeader:hover {
+    background-color: #e9ecef;
+}
+
+/* Sliders */
+.stSlider > div > div > div {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Download Button Styling */
+.stDownloadButton > button {
+    border-radius: 8px;
+    border: 2px solid #667eea;
+    color: #667eea;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stDownloadButton > button:hover {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+/* Video Preview */
+video {
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+/* Input Fields */
+input[type="text"], input[type="number"], textarea, select {
+    border-radius: 8px !important;
+    border: 2px solid #e9ecef !important;
+    transition: all 0.3s ease !important;
+}
+
+input[type="text"]:focus, input[type="number"]:focus, textarea:focus, select:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}
+
+/* Section Headers */
+h1, h2, h3 {
+    color: #1e293b;
+    font-weight: 700;
+}
+
+/* Cards and Containers */
+.element-container {
+    transition: all 0.3s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.main .block-container {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-header {
+        font-size: 2.5rem;
+    }
+    
+    .sub-header {
+        font-size: 1.1rem;
+    }
+    
+    .clip-card {
+        padding: 1rem;
+    }
+}

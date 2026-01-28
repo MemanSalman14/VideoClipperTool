@@ -1,0 +1,27 @@
+# Clip duration settings (in seconds)
+clip_duration:
+  min: 30
+  max: 40
+  target: 35  # Ideal clip duration
+
+# Number of clips to extract per video
+clips_per_video: 4
+
+# Input/Output directories
+paths:
+  input_videos: "input_videos"
+  input_transcripts: "input_videos"  # Same folder as videos, with .json extension
+  output_clips: "output_clips"
+
+# FFmpeg settings
+ffmpeg:
+  codec: "libx264"
+  preset: "fast"
+  crf: 23
+  audio_codec: "aac"
+
+# Processing settings
+processing:
+  batch_size: 5  # Process N videos at a time
+  parallel: false  # Set to true for parallel processing (experimental)
+  dry_run: false  # Set to true to test without creating clips

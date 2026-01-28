@@ -1,0 +1,29 @@
+{
+  "transcript": [
+    {
+      "start": 0,
+      "end": 30,
+      "text": "Welcome to our video on automated video clipping."
+    },
+    {
+      "start": 31,
+      "end": 60,
+      "text": "In this video, we will explore how to process transcripts and clip videos."
+    },
+    {
+      "start": 61,
+      "end": 90,
+      "text": "Let's dive into the details of our automated system."
+    },
+    {
+      "start": 91,
+      "end": 120,
+      "text": "We will use an LLM for summarization and timestamp extraction."
+    },
+    {
+      "start": 121,
+      "end": 150,
+      "text": "Finally, we will demonstrate how to use FFmpeg for video trimming."
+    }
+  ]
+}
